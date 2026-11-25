@@ -1,0 +1,6 @@
+/renovations   /v1/   301
+/renovations/* /v1/:splat 301
+/one   /v2/   301
+/one/* /v2/:splat 301
+/two   /v3/   301
+/two/* /v3/:splat 301
