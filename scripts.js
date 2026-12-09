@@ -55,6 +55,52 @@ let desktopAnimationsInitialized = false;
   }, 3000);
 })();
 
+// Defer project card video until it is close to the viewport.
+(function () {
+  var videos = document.querySelectorAll('video[data-deferred-video]');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!videos.length || reduceMotion) return;
+
+  var activateVideo = function (video) {
+    if (video.dataset.loaded === 'true') return;
+
+    var sources = video.querySelectorAll('source[data-src]');
+    if (!sources.length) return;
+
+    sources.forEach(function (source) {
+      source.src = source.dataset.src;
+      source.removeAttribute('data-src');
+    });
+
+    video.dataset.loaded = 'true';
+    video.load();
+
+    var playback = video.play();
+    if (playback && typeof playback.catch === 'function') {
+      playback.catch(function () {});
+    }
+  };
+
+  if (!('IntersectionObserver' in window)) {
+    videos.forEach(activateVideo);
+    return;
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        activateVideo(entry.target);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '600px 0px' });
+
+  videos.forEach(function (video) {
+    observer.observe(video);
+  });
+})();
+
 function initDesktopAnimations() {
   // Check if GSAP is available
   if (typeof gsap === 'undefined') {
