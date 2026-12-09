@@ -328,19 +328,28 @@ const initProcessAccordion = () => {
 };
 initProcessAccordion();
 
-// Video loading logic (all devices)
+// Keep the hero poster as the initial view and load video only when motion is allowed.
 (function () {
   var video = document.getElementById('hero-video');
   var poster = document.querySelector('.hero-poster');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if (!video || !poster) return;
+  if (!video || !poster || reduceMotion) return;
 
   // Set responsive poster based on viewport
   var isMobile = window.matchMedia('(max-width: 768px)').matches;
   video.setAttribute('poster', isMobile ? video.dataset.posterMobile : video.dataset.posterDesktop);
 
-  // Load and play video on all devices
+  // Delay the background video until the initial page content has settled.
   setTimeout(function () {
+    var sources = video.querySelectorAll('source[data-src]');
+    if (!sources.length) return;
+
+    sources.forEach(function (source) {
+      source.src = source.dataset.src;
+      source.removeAttribute('data-src');
+    });
+
     video.load();
     video.play().then(function () {
       poster.style.opacity = '0';
