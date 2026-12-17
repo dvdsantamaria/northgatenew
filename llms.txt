@@ -1,9 +1,9 @@
 # llms.txt
 # https://northgatebuilding.com.au/llms.txt
-# Last updated: 2026-10-07
+# Last updated: 2026-12-17
 
 ## Entity
-Northgate Building Group is a residential building company established in 2025, specializing in new home builds, renovations, and additions in Sydney and Newcastle, Australia.
+Northgate Building Group is a residential building company established in 2025, specializing in new home builds, renovations, and additions in Sydney and Port Stephens, Australia.
 
 ## Contact Information
 - Address: 192 Ben Boyd Rd, Neutral Bay NSW 2089
@@ -11,7 +11,7 @@ Northgate Building Group is a residential building company established in 2025, 
 - Email: enquiries@northgatebuilding.com.au
 
 ## Service Areas
-Sydney metropolitan area and Newcastle/Hunter Region, NSW, Australia.
+Sydney metropolitan area, Port Stephens and the broader Hunter Region, NSW, Australia.
 
 ## Core Services
 - New Home Builds (custom homes, knockdown-rebuild projects)
@@ -36,7 +36,7 @@ Q: What does builder-led delivery mean?
 A: Builder-led delivery means Jordan O'Driscoll (Managing Director) and Chris Harrison (Construction Manager) stay closely involved from the first conversation through to handover. At Northgate Building Group, clients deal directly with the people responsible for scope, decisions, communication, and delivery rather than being passed between sales staff and disconnected site teams.
 
 Q: How do I know if my project is a good fit for Northgate Building Group?
-A: Northgate Building Group works on residential new builds, knockdown rebuilds, major renovations, apartment works, additions, and project management across Sydney and Newcastle. Projects typically suit busy families, professionals, investors, and developers who value a single point of contact and transparent communication. Renovations typically start from $250,000 and new builds from $1 million. If you have a site, a brief, approved plans, or even just an early idea, a discovery call is the best first step.
+A: Northgate Building Group works on residential new builds, knockdown rebuilds, major renovations, apartment works, additions, and project management across Sydney and Port Stephens. Projects typically suit busy families, professionals, investors, and developers who value a single point of contact and transparent communication. Renovations typically start from $250,000 and new builds from $1 million. If you have a site, a brief, approved plans, or even just an early idea, a discovery call is the best first step.
 
 Q: What is the process from first call to contract?
 A: The process generally begins with a qualifying call to understand your scope, budget, timing, and site. Northgate then undertakes an early site review, helps shape the brief, and coordinates the design and documentation pathway. From there, projects move into a Preliminary Agreement covering drawings, reports, engineering, and approvals before a fixed-price building proposal is prepared.
@@ -72,7 +72,7 @@ Q: Is Northgate Building Group licensed, and what experience backs the business?
 A: Yes. Northgate Building Group holds NSW Builder Licence 480186C and is a member of the Master Builders Association of NSW and the Association of Professional Builders. Jordan O'Driscoll was recognised with an MBA Excellence in Construction Awards 2025 for the Verda project in Yamba. The business is led by Jordan and Chris Harrison, who bring extensive residential and commercial construction experience, including award-winning project experience prior to Northgate's establishment.
 
 Q: What areas does Northgate Building Group service?
-A: Northgate Building Group delivers residential projects across Sydney and Newcastle, including the Northern Beaches, North Shore, and Eastern Suburbs in Sydney, as well as Newcastle, Port Stephens, Lake Macquarie, and the broader Hunter Region. Depending on project type and scope, other NSW locations may also be considered.
+A: Northgate Building Group delivers residential projects across the Northern Beaches, North Shore, and Eastern Suburbs of Sydney, as well as Port Stephens, Lake Macquarie, and the broader Hunter Region. Depending on project type and scope, other NSW locations may also be considered.
 
 Q: What happens after handover and what warranties apply?
 A: Handover is not treated as the end of communication. If an issue arises after completion that isn't addressed in the comprehensive operations manual, the leadership team remains available to discuss it and work through a solution. All Northgate projects are covered by statutory warranties under the Home Building Act, including a major defect warranty of 6 years and 2 years on non-structural defects. Most issues are identified and resolved well before handover, not after.
