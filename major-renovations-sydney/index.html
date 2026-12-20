@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Renovations, Extensions & New Homes Sydney | Northgate Building Group</title>
-  <meta name="description" content="Major renovations, extensions and new homes across the Northern Beaches and North Shore. Projects from $750,000. Now taking enquiries for projects planned for April to June 2027. Leave your details and we will be in touch in January.">
+  <meta name="description" content="Major renovations, extensions and new homes across the Northern Beaches and North Shore. Projects from $750,000. Now taking enquiries for projects planned for April to June 2027.">
   <meta property="og:title" content="Renovations, Extensions & New Homes Sydney | Northgate Building Group">
-  <meta property="og:description" content="Major renovations, extensions and new homes across the Northern Beaches and North Shore. Projects from $750,000. Now taking enquiries for projects planned for April to June 2027. Leave your details and we will be in touch in January.">
+  <meta property="og:description" content="Major renovations, extensions and new homes across the Northern Beaches and North Shore. Projects from $750,000. Now taking enquiries for projects planned for April to June 2027.">
   <meta name="robots" content="noindex, follow">
   <link rel="icon" href="/major-renovations-sydney/v8-assets/assets/favicon.ico">
   <style>
@@ -1733,9 +1733,23 @@
 
     /* Hero */
     .hero-text h1 { margin-bottom: 26px; }
-    .hero-promise { border-left: 2px solid var(--sand); padding: 2px 0 2px 18px; margin: 0 0 32px; max-width: 600px; }
-    .hero-promise-label { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sand); margin-bottom: 8px; }
-    .hero-promise-text { display: block; font-family: var(--font-heading); font-weight: 500; font-size: clamp(21px, 2.1vw, 28px); line-height: 1.25; letter-spacing: -0.01em; color: var(--white); }
+    .hero-promise {
+      border-inline-start: 2px solid var(--sand);
+      padding-inline-start: clamp(0.75rem, 1.5vw, 1.125rem);
+      margin: 0 0 clamp(1.25rem, 2.5vw, 1.75rem);
+    }
+    .hero-date {
+      display: block;
+      margin-block-start: 0.12em;
+      color: var(--sand);
+    }
+    .hero-service {
+      font-family: var(--font-heading);
+      font-size: clamp(1.25rem, 1rem + 0.9vw, 1.875rem);
+      line-height: 1.2;
+      color: var(--white);
+      text-wrap: pretty;
+    }
     .hero-actions { margin-bottom: 0; }
     .hero-guide-link { margin: 22px 0 16px; }
     .hero-micro { font-size: 14px; line-height: 1.6; color: rgba(255, 255, 255, 0.72); margin: 0; }
@@ -1745,7 +1759,6 @@
       .hero-actions .btn { width: 100%; padding: 16px 18px; font-size: 15.5px; }
       .hero-micro span { display: block; }
       .hero-micro span + span::before { content: none; }
-      .hero-promise { margin-bottom: 28px; }
     }
 
     /* The Northgate Guarantee */
@@ -1907,7 +1920,8 @@
       .hero-bg img { object-position: 100% 10%; }
       .hero-overlay { background: linear-gradient(to bottom, rgba(20, 19, 18, 0) 86%, #141312 100%), linear-gradient(90deg, rgba(20, 19, 18, 0.94) 0%, rgba(20, 19, 18, 0.72) 45%, rgba(20, 19, 18, 0.25) 100%); }
       .hero-content { padding-top: 40px; margin-top: 0; flex-grow: 1; }
-      .hero-section .hero-text .eyebrow, .hero-section #hero-heading { max-width: var(--hero-room); }
+      .hero-section .hero-text .eyebrow, .hero-section #hero-heading,
+      .hero-section .hero-service { max-width: var(--hero-room); }
       .hero-section #hero-heading { font-size: min(clamp(40px, 4.6vw, 70px), calc(var(--hero-room) / 7.4)); }
       @supports (container-type: size) {
         .hero-section { --hero-room: calc(100vw - 0.42 * var(--hero-imgw) - 40px - max(32px, 50vw - 588px)); }
@@ -1924,11 +1938,11 @@
       .final-cta-actions { flex-direction: column; align-items: stretch; max-width: 320px; margin-left: auto; margin-right: auto; }
     }
     #why .comparison-card.card-highlight { border-top: 1px solid var(--sand); box-shadow: inset 0 2px 0 var(--sand), 0 12px 36px rgba(20, 19, 18, 0.15); }
-    .hero-actions { gap: 14px 24px; flex-wrap: nowrap; }
-    .hero-actions .hero-micro { max-width: 190px; line-height: 1.45; text-wrap: balance; }
+    .hero-actions { gap: 0.75rem 1.5rem; }
+    .hero-actions .hero-micro { max-width: 13rem; line-height: 1.45; }
     @media (max-width: 640px) {
-      .hero-actions { flex-direction: column; align-items: stretch; gap: 12px; }
-      .hero-actions .hero-micro { max-width: none; text-align: center; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .hero-micro { max-width: none; text-align: left; }
     }
     @media (min-width: 992px) {
       @supports (grid-template-rows: subgrid) {
@@ -2037,7 +2051,7 @@
    "name": "I'm not ready to talk yet. Where do I start?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Explore the building process, then share your plans when you are ready. We will follow up in January."
+    "text": "Explore the building process, then share your plans when you are ready."
    }
   },
   {
@@ -2045,7 +2059,7 @@
    "name": "What happens after I enquire?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "We will review your enquiry and be in touch in January about your project, budget and timing. If it is a good fit, we can arrange a free site visit with no obligation."
+    "text": "We’ll review your enquiry and get in touch to discuss your project, budget and timing. If it is a good fit, we can arrange a free site visit with no obligation."
    }
   }
  ]
@@ -2089,14 +2103,11 @@
     <div class="container hero-content">
       <div class="hero-text">
         <span class="eyebrow eyebrow-sand">Northern Beaches &amp; North Shore builder</span>
-        <h1 id="hero-heading">Major Renovations and Extensions across <span class="hl">Sydney</span>.</h1>
-        <p class="hero-promise">
-          <span class="hero-promise-label">Planning your build</span>
-          <span class="hero-promise-text">Now taking enquiries for projects planned for April to June 2027.</span>
-        </p>
+        <h1 id="hero-heading">Now taking on projects for <span class="hero-date">April to June 2027</span></h1>
+        <p id="hero-service" class="hero-promise hero-service">Major Renovations and Extensions across <span class="hl">Sydney</span>.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="hero">Tell us about your project <span aria-hidden="true">→</span></a>
-          <p class="hero-micro">Leave your details and we will be in touch in January.</p>
+          <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="hero">Start planning your build <span aria-hidden="true">→</span></a>
+          <p class="hero-micro">Share your plans and we’ll be in touch.</p>
         </div>
       </div>
     </div>
@@ -2250,7 +2261,7 @@
           <div class="arch-card reveal">
             <span class="arch-card-num" aria-hidden="true">02</span>
             <h3>Plans drawn or approved</h3>
-            <p>Tell us about your plans and budget in the enquiry form. We will follow up in January to discuss the drawings and what may need resolving before tender.</p>
+            <p>Tell us about your plans and budget in the enquiry form. We can talk through the drawings and what needs resolving before tender.</p>
             <a class="btn btn-secondary js-stage" href="#door-a" data-stage="plans_ready" data-track="architect_cta" data-place="plans">Ask for a plan review <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -2275,6 +2286,7 @@
           <div class="project-card-body">
             <h3 class="project-card-title">Nelson Bay Penthouse</h3>
             <p class="project-card-scope">Two-storey coastal apartment renovation overlooking Little Beach</p>
+            <span class="project-card-meta">Project value $1.1M</span>
           </div>
         </div>
         <div class="project-card reveal">
@@ -2380,7 +2392,7 @@
           <div class="journey-node" aria-hidden="true">01</div>
           <div class="journey-card reveal">
             <h3 class="journey-title"><span class="sr-only">Step 1: </span>Initial Conversation</h3>
-            <p class="journey-desc">Tell us about your goals and where you are up to in the process. We will follow up in January to discuss your project.</p>
+            <p class="journey-desc">Tell us about your goals and where you are up to in the process. We’ll get in touch to discuss your project.</p>
             <p class="journey-decide"><b>You decide</b>What you want the home to do, and the budget you're comfortable with.</p>
           </div>
         </div>
@@ -2429,7 +2441,7 @@
       <div class="process-next reveal">
         <div>
           <h3>It starts with an enquiry.</h3>
-          <p>Leave your project details below and we will be in touch in January.</p>
+          <p>Share your project details and we’ll be in touch.</p>
         </div>
         <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="process">Start with step 1 <span aria-hidden="true">→</span></a>
       </div>
@@ -2452,7 +2464,7 @@
         <div class="door-a-intro reveal">
           <span class="door-label">Project enquiry</span>
           <h3>Tell us what you are planning.</h3>
-          <p>Share a few details about your property and project. We will review your enquiry and get in touch in January to discuss next steps.</p>
+          <p>Share a few details about your property and project. We’ll review your enquiry and get in touch to discuss next steps.</p>
         </div>
 
         <div class="door-a-form">
@@ -2668,7 +2680,7 @@
             <div id="form-thanks" class="form-thanks" hidden>
               <div class="form-thanks-icon" aria-hidden="true">✓</div>
               <h3>Thanks<span id="thanks-name"></span>.</h3>
-              <p id="thanks-message">We have received your enquiry. We will be in touch in January to discuss your project and next steps.</p>
+              <p id="thanks-message">Thanks for sharing your project. We’ve received your enquiry and will be in touch.</p>
             </div>
           </div>
         </div>
@@ -2676,7 +2688,7 @@
         <div class="door-a-aside reveal">
           <span class="next-steps-label">What happens next</span>
           <ol class="next-steps">
-            <li>We review your enquiry and get in touch in January.</li>
+            <li>We review your enquiry and get in touch.</li>
             <li>If the project is a fit, we can arrange a free site visit.</li>
             <li>We discuss your goals, timing and budget, and agree on the next steps.</li>
           </ol>
@@ -2703,7 +2715,7 @@
           <p>Explore the stages from your first enquiry to handover, including the decisions that can affect price and timing.</p>
         </div>
         <div class="door-b-card reveal">
-          <p>Have an idea, a sketch or plans already? Share what you know so we can discuss the right next step in January.</p>
+          <p>Have an idea, a sketch or plans already? Share what you know so we can discuss the right next step.</p>
           <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="planning">Share your plans <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -2759,11 +2771,11 @@
           </details>
           <details>
             <summary><span>What happens after I enquire?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-answer"><p>We will review your enquiry and be in touch in January about your project, budget and timing. If it is a good fit, we can arrange a free site visit with no obligation.</p></div>
+            <div class="faq-answer"><p>We’ll review your enquiry and get in touch to discuss your project, budget and timing. If it is a good fit, we can arrange a free site visit with no obligation.</p></div>
           </details>
         </div>
       </div>
-      <p class="faq-more reveal">Still have a question? <a href="#door-a" data-track="door_a_click" data-place="faq">Leave your details</a> and we will be in touch in January.</p>
+      <p class="faq-more reveal">Still have a question? <a href="#door-a" data-track="door_a_click" data-place="faq">Leave your details</a> and we’ll be in touch.</p>
     </div>
   </section>
 
@@ -2773,8 +2785,8 @@
     <div class="cta-overlay"></div>
     <div class="container">
       <div class="final-cta-inner reveal">
-        <h2>Planning a project for <span class="hl">April to June 2027?</span></h2>
-        <p class="final-cta-text">Tell us what you have in mind and we will follow up in January. Projects from $750,000 incl. GST across the North Shore and Northern Beaches.</p>
+        <h2>Planning a project for <span class="hl">April to June 2027</span></h2>
+        <p class="final-cta-text">Tell us what you have in mind and we’ll be in touch. Projects from $750,000 incl. GST across the North Shore and Northern Beaches.</p>
         <div class="final-cta-actions">
           <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="final">Send an enquiry <span aria-hidden="true">→</span></a>
           <a class="btn btn-secondary-white" href="#door-b" data-track="door_b_click" data-place="final">Still planning? Explore next steps</a>
@@ -2821,8 +2833,8 @@
 
       track('landing_view');
 
-      // Dynamic H1, built only from fixed strings
-      function updateHeroH1() {
+      // Personalise the service line using the campaign URL.
+      function updateHeroService() {
         var serviceParam = (params.get('service') || '').trim().toLowerCase();
         var areaParam = (params.get('area') || '').trim().toLowerCase();
         var utmTerm = (params.get('utm_term') || '').trim().toLowerCase();
@@ -2870,8 +2882,8 @@
         } else if (resolvedService === 'builders') {
           headingHtml = bareAreaHtml + ' Builders for Major Renovations and Extensions.';
         }
-        var h1El = document.getElementById('hero-heading');
-        if (h1El) { h1El.innerHTML = headingHtml; }
+        var serviceLine = document.getElementById('hero-service');
+        if (serviceLine) { serviceLine.innerHTML = headingHtml; }
       }
 
       // Header scroll behaviour
@@ -3040,7 +3052,7 @@
       }
 
       document.addEventListener('DOMContentLoaded', function() {
-        updateHeroH1();
+        updateHeroService();
         initHeaderScroll();
         initScrollReveal();
         showStep(1);
