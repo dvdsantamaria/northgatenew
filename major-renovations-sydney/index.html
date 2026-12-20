@@ -1778,7 +1778,10 @@
     .g-terms ul { list-style: none; display: grid; gap: 9px; }
     .g-terms li { position: relative; padding-left: 16px; font-size: 14.5px; line-height: 1.55; color: var(--ink); }
     .g-terms li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--sand); }
-    .guarantee-proof { display: grid; grid-template-columns: 1fr; max-width: 760px; margin-top: 48px; }
+    .guarantee-proof { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 48px; }
+    @media (min-width: 768px) {
+      .guarantee-proof { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 48px); }
+    }
     .g-quote { border-left: 2px solid var(--sand); padding-left: 20px; }
     .g-quote blockquote { font-family: var(--font-heading); font-size: clamp(20px, 2vw, 24px); line-height: 1.35; color: var(--night); margin-bottom: 8px; }
     .g-quote cite { font-style: normal; font-size: 14px; font-weight: 600; color: var(--sand-deep); }
