@@ -2040,6 +2040,12 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D6BNWWCL93"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-D6BNWWCL93');gtag('config','AW-17545826472');</script>
   <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','xxhakp75nw');</script>
+<style>
+    #reviews + .reviews-grid { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2rem) / 3); grid-template-columns: none; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1rem; }
+    #reviews + .reviews-grid .review-card { scroll-snap-align: start; }
+    @media (max-width: 900px) { #reviews + .reviews-grid { grid-auto-columns: calc((100% - 1rem) / 2); } }
+    @media (max-width: 600px) { #reviews + .reviews-grid { grid-auto-columns: 90%; } }
+  </style>
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MLN4MHFX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -2069,8 +2075,8 @@
     <div class="container hero-content">
       <div class="hero-text">
         <span class="eyebrow eyebrow-sand">Northern Beaches &amp; North Shore builder</span>
-        <h1 id="hero-heading">Now taking on projects for <span class="hero-date">April to June 2027</span></h1>
-        <p id="hero-service" class="hero-promise hero-service">Major Renovations and Extensions across <span class="hl">Sydney</span>.</p>
+        <h1 id="hero-heading">Major Renovations and Extensions across <span class="hl">Sydney</span>.</h1>
+        <p id="hero-service" class="hero-promise hero-service">Now taking on projects for <span class="hl">April to June 2027</span>.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#door-a" data-track="door_a_click" data-place="hero">Start planning your build <span aria-hidden="true">→</span></a>
         </div>
@@ -2343,6 +2349,9 @@
           <p class="review-quote">From our very first meeting, Chris listened carefully to our ideas and guided us through each stage of the build. The finished home is even more spacious and beautifully detailed than we imagined, features like the hidden rumpus and the butler's pantry make daily life a joy. The whole process was clear and stress-free, and we couldn't be happier with the result.</p>
           <div class="review-author">Michael and Ian, Homeowners</div>
         </div>
+        <div class="review-card"><span class="review-quote-mark" aria-hidden="true">“</span><p class="review-quote">We’re currently working with Northgate on a two-storey penthouse apartment renovation, and it’s been an outstanding experience so far. Jordan has been reliable, professional, and incredibly detail-oriented. He’s kept us informed every step of the way and has gone above and beyond to make sure the work is done right.</p><div class="review-author">Kade Fallins</div></div>
+        <div class="review-card"><span class="review-quote-mark" aria-hidden="true">“</span><p class="review-quote">The quality of workmanship and technical compliance was excellent. Aside from their technical abilities, all of the team at Northgate Building Group were genuinely nice people that just wanted achieve a good construction outcome for their clients.</p><div class="review-author">Stephen Poulter, Building Certifier</div></div>
+        <div class="review-card"><span class="review-quote-mark" aria-hidden="true">“</span><p class="review-quote">We were worried about finding a builder who wouldn’t cut corners. Chris and the team exceeded every expectation, the joinery, the finishes, every detail executed to an exceptional standard. Walking through our home, the quality of craftsmanship is evident in every room.</p><div class="review-author">Sharon and Matt</div></div>
       </div>
       <p class="swipe-hint" aria-hidden="true">Swipe to read more <span>→</span></p>
     </div>
@@ -2452,26 +2461,6 @@
                 <!-- Step 1: Location -->
                 <div class="form-step active" data-step="1">
                   <div class="form-legend">Where is the property?</div>
-                  <div class="form-sublegend">Area *</div>
-                  <div class="tiles-grid cols-2">
-                    <label class="tile-label">
-                      <input type="radio" name="area" value="northern-beaches">
-                      <span class="tile-content">Northern Beaches</span>
-                    </label>
-                    <label class="tile-label">
-                      <input type="radio" name="area" value="north-shore">
-                      <span class="tile-content">North Shore</span>
-                    </label>
-                    <label class="tile-label">
-                      <input type="radio" name="area" value="lower-north-shore">
-                      <span class="tile-content">Lower North Shore</span>
-                    </label>
-                    <label class="tile-label">
-                      <input type="radio" name="area" value="other">
-                      <span class="tile-content">Somewhere else</span>
-                    </label>
-                  </div>
-                  <div id="error-area" class="form-error">Please select an area.</div>
                   <div class="form-group" style="margin-top: 20px;">
                     <label for="field-suburb">Suburb *</label>
                     <input type="text" id="field-suburb" name="property_suburb" class="form-input" placeholder="e.g. Manly, Mosman" autocomplete="address-level2">
@@ -2619,8 +2608,9 @@
                     </div>
                   </div>
                   <div class="form-group">
-                    <label for="field-phone">Phone (optional)</label>
-                    <input type="tel" id="field-phone" name="phone" class="form-input" autocomplete="tel">
+                    <label for="field-phone">Phone *</label>
+                    <input type="tel" id="field-phone" name="phone" class="form-input" autocomplete="tel" required>
+                    <div id="error-phone" class="form-error">Please enter your phone number.</div>
                   </div>
                   <div class="form-group">
                     <label for="field-email">Email *</label>
@@ -2736,7 +2726,7 @@
           </details>
           <details>
             <summary><span>I'm not ready to talk yet. <span class="nowrap">Where do I start?</span></span><span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-answer"><p>Explore the building process above, or <a href="#door-a" data-track="door_a_click" data-place="faq">share your plans</a> when you are ready.</p></div>
+            <div class="faq-answer"><p>Explore the building process above or just reach out for a general conversation and we can give you some high level advice free of charge.</p></div>
           </details>
           <details>
             <summary><span>What happens after I enquire?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
@@ -2852,7 +2842,7 @@
           headingHtml = bareAreaHtml + ' Builders for Major Renovations and Extensions.';
         }
         var serviceLine = document.getElementById('hero-service');
-        if (serviceLine) { serviceLine.innerHTML = headingHtml; }
+        
       }
 
       // Header scroll behaviour
@@ -2905,15 +2895,11 @@
 
       function showStep(step) {
         currentStep = step;
-        document.querySelectorAll('.form-step').forEach(function(s) {
-          s.classList.toggle('active', parseInt(s.getAttribute('data-step'), 10) === step);
-        });
-        if (stepLabel) { stepLabel.textContent = 'Step ' + step + ' of ' + totalSteps; }
-        if (progressFill) { progressFill.style.width = (step / totalSteps * 100) + '%'; }
-        if (btnPrev) { btnPrev.style.display = (step > 1) ? 'inline-flex' : 'none'; }
-        if (btnNext) { btnNext.style.display = (step < totalSteps) ? 'inline-flex' : 'none'; }
-        if (btnSubmit) { btnSubmit.style.display = (step === totalSteps) ? 'inline-flex' : 'none'; }
-        if (step === 4 && window.NorthgateEnquiry) { window.NorthgateEnquiry.show(); }
+        if (step !== 1) {
+          var section = document.querySelector('.form-step[data-step="' + step + '"]');
+          if (section) section.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        if (window.NorthgateEnquiry) window.NorthgateEnquiry.show();
       }
 
       function markStep(step) {
@@ -2932,7 +2918,6 @@
           if (!f || !f.value.trim()) { showError(errorId); ok = false; }
         }
         if (step === 1) {
-          need('input[name="area"]:checked', 'error-area');
           needText('field-suburb', 'error-property_suburb');
         } else if (step === 2) {
           need('input[name="project_type"]:checked', 'error-project_type');
@@ -2941,6 +2926,7 @@
           need('input[name="project_stage"]:checked', 'error-project_stage');
           need('input[name="target_timing"]:checked', 'error-target_timing');
         } else if (step === 4) {
+          needText('field-phone', 'error-phone');
           needText('field-first_name', 'error-first_name');
           needText('field-last_name', 'error-last_name');
           var email = document.getElementById('field-email');
