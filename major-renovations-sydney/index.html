@@ -295,47 +295,14 @@
       filter: none;
     }
 
-    .header-right {
-      display: none;
-      align-items: center;
-      gap: 10px;
-      color: var(--white);
-      font-size: 15px;
-      font-weight: 500;
-    }
-
-    .header-call-label {
-      color: var(--white);
-      opacity: 0.9;
-    }
-
-    .header-call-link {
-      color: var(--sand);
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
-    .header-call-link:hover {
-      text-decoration: underline;
-    }
-
-    .header-mobile-btn {
-      display: inline-flex;
-      padding: 10px 18px;
+    .header-enquiry {
+      padding: 10px 20px;
       font-size: 14px;
-      background-color: var(--sand);
-      color: var(--night);
-      border-color: var(--sand);
-      font-weight: 600;
+      white-space: nowrap;
     }
 
-    @media (min-width: 768px) {
-      .header-right {
-        display: flex;
-      }
-      .header-mobile-btn {
-        display: none;
-      }
+    .header-enquiry[hidden] {
+      display: none;
     }
 
     /* Hero Section */
@@ -2084,11 +2051,7 @@
         <a href="#top" aria-label="Northgate Building Group Home">
           <img class="header-logo" src="/major-renovations-sydney/v8-assets/vendor/build.northgatebuilding.com.au/wp-content/uploads/2026/01/newlogo.png" alt="Northgate Building Group" width="170" height="37">
         </a>
-        <div class="header-right">
-          <span class="header-call-label">Planning for 2027?</span>
-          <a class="header-call-link" href="#door-a" data-track="door_a_click" data-place="header">Send an enquiry</a>
-        </div>
-        <a class="btn btn-secondary header-mobile-btn" href="#door-a" data-track="door_a_click" data-place="header">Send an enquiry</a>
+        <a class="btn btn-primary header-enquiry" href="#door-a" data-track="door_a_click" data-place="header" hidden>Send an enquiry <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </header>
@@ -2895,11 +2858,17 @@
       // Header scroll behaviour
       function initHeaderScroll() {
         var header = document.querySelector('.site-header');
+        var heroButton = document.querySelector('.hero-actions .btn');
+        var headerButton = document.querySelector('.header-enquiry');
         if (!header) return;
         function onScroll() {
           if (window.scrollY > 80) { header.classList.add('is-scrolled'); }
           else { header.classList.remove('is-scrolled'); }
+          if (heroButton && headerButton) {
+            headerButton.hidden = heroButton.getBoundingClientRect().bottom > header.getBoundingClientRect().bottom;
+          }
         }
+        window.addEventListener('resize', onScroll);
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
       }
